@@ -1,104 +1,378 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>یک سورپرایز برای تو 🎀</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    * {
-      box-sizing: border-box;
+<title>یه سورپرایز برای تو 🎁</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    min-height:100vh;
+    font-family:Tahoma, Arial, sans-serif;
+    background:
+        radial-gradient(circle at top,#5b174d 0%,#250d2d 40%,#100818 100%);
+    color:white;
+    overflow:hidden;
+}
+
+.container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+    position:relative;
+}
+
+.card{
+    width:100%;
+    max-width:520px;
+    text-align:center;
+    padding:35px 24px;
+    border-radius:30px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.15);
+    box-shadow:0 20px 70px rgba(0,0,0,.45);
+    backdrop-filter:blur(12px);
+    animation:appear 1s ease;
+}
+
+.gift{
+    font-size:75px;
+    display:inline-block;
+    animation:float 2.5s ease-in-out infinite;
+    filter:drop-shadow(0 10px 20px rgba(255,80,170,.4));
+}
+
+h1{
+    font-size:29px;
+    margin:18px 0 14px;
+    line-height:1.5;
+}
+
+.subtitle{
+    font-size:16px;
+    line-height:2;
+    color:#f6dce9;
+    margin-bottom:25px;
+}
+
+button{
+    border:0;
+    padding:16px 30px;
+    border-radius:50px;
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    background:linear-gradient(135deg,#ff4fa3,#9b5cff);
+    box-shadow:0 8px 30px rgba(255,79,163,.35);
+    transition:.25s;
+}
+
+button:hover{
+    transform:translateY(-3px) scale(1.03);
+}
+
+button:active{
+    transform:scale(.93);
+}
+
+.hidden{
+    display:none;
+}
+
+.message{
+    margin-top:25px;
+    padding:20px;
+    border-radius:22px;
+    background:rgba(255,255,255,.09);
+    line-height:2;
+    animation:pop .6s ease;
+}
+
+.choice{
+    margin-top:20px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.choice button{
+    width:100%;
+}
+
+.small{
+    background:rgba(255,255,255,.1);
+    box-shadow:none;
+}
+
+#final{
+    font-size:21px;
+    line-height:2;
+    color:#ffd6eb;
+}
+
+.heart{
+    position:fixed;
+    bottom:-30px;
+    font-size:22px;
+    pointer-events:none;
+    animation:rise linear forwards;
+}
+
+.sparkle{
+    position:fixed;
+    pointer-events:none;
+    font-size:18px;
+    animation:sparkle .8s ease-out forwards;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0) rotate(-3deg)}
+    50%{transform:translateY(-12px) rotate(3deg)}
+}
+
+@keyframes appear{
+    from{
+        opacity:0;
+        transform:translateY(30px) scale(.95);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+
+@keyframes pop{
+    from{
+        opacity:0;
+        transform:scale(.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes rise{
+    to{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+@keyframes sparkle{
+    to{
+        transform:translateY(-60px) scale(1.7);
+        opacity:0;
+    }
+}
+
+@media(max-width:450px){
+    h1{
+        font-size:25px;
     }
 
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: Arial, sans-serif;
-      background: linear-gradient(135deg, #120018, #3b0b45, #120018);
-      color: white;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
+    .gift{
+        font-size:65px;
     }
 
-    .container {
-      text-align: center;
-      padding: 25px;
-      max-width: 500px;
+    .card{
+        padding:30px 18px;
     }
-
-    .sparkle {
-      font-size: 45px;
-      animation: float 2s ease-in-out infinite;
-    }
-
-    h1 {
-      font-size: 28px;
-      margin: 20px 0 12px;
-    }
-
-    p {
-      font-size: 17px;
-      opacity: 0.85;
-      line-height: 1.8;
-    }
-
-    button {
-      margin-top: 25px;
-      padding: 16px 35px;
-      border: none;
-      border-radius: 50px;
-      font-size: 18px;
-      font-weight: bold;
-      color: white;
-      background: linear-gradient(45deg, #ff4fa3, #a855f7);
-      box-shadow: 0 0 25px rgba(255, 79, 163, 0.6);
-      cursor: pointer;
-      animation: pulse 1.7s infinite;
-    }
-
-    button:active {
-      transform: scale(0.92);
-    }
-
-    @keyframes pulse {
-      0%, 100% {
-        transform: scale(1);
-      }
-      50% {
-        transform: scale(1.08);
-      }
-    }
-
-    @keyframes float {
-      0%, 100% {
-        transform: translateY(0);
-      }
-      50% {
-        transform: translateY(-12px);
-      }
-    }
-  </style>
+}
+</style>
 </head>
 
 <body>
 
-  <div class="container">
+<div class="container">
 
-    <div class="sparkle">✨</div>
+    <div class="card">
 
-    <h1>یه چیزی برات آماده کردم...</h1>
+        <div class="gift">🎁</div>
 
-    <p>
-      ولی برای دیدنش باید خودت کشفش کنی 👀
-    </p>
+        <h1>یه سورپرایز کوچولو برای تو دارم! ✨</h1>
 
-    <button>
-      شروع کنیم؟ 🎁
-    </button>
+        <p class="subtitle">
+            ولی برای دیدنش باید یه مرحله رو رد کنی... 😏
+            <br>
+            آماده‌ای؟
+        </p>
 
-  </div>
+        <button onclick="start()">
+            شروع سورپرایز ✨
+        </button>
+
+        <div id="game" class="hidden">
+
+            <div class="message">
+                خب خب... 😌<br>
+                حالا یه انتخاب داری!
+                <br>
+                <strong>کدومو انتخاب می‌کنی؟</strong>
+            </div>
+
+            <div class="choice">
+
+                <button onclick="choose(1)">
+                    💗 گزینه اول
+                </button>
+
+                <button class="small" onclick="choose(2)">
+                    👀 گزینه دوم
+                </button>
+
+            </div>
+
+        </div>
+
+        <div id="result" class="hidden"></div>
+
+    </div>
+
+</div>
+
+<script>
+
+function start(){
+
+    document.querySelector("button").style.display="none";
+
+    document.querySelector(".subtitle").innerHTML =
+        "آفرین 😌<br>حالا ببینیم انتخابت چیه...";
+
+    document.getElementById("game").classList.remove("hidden");
+
+    hearts(8);
+}
+
+function choose(option){
+
+    const game = document.getElementById("game");
+    const result = document.getElementById("result");
+
+    game.classList.add("hidden");
+    result.classList.remove("hidden");
+
+    if(option === 1){
+
+        result.innerHTML = `
+            <div class="message">
+                <div style="font-size:45px">🥰</div>
+                <p>
+                انتخاب قشنگی کردی!
+                <br><br>
+                ولی هنوز سورپرایز اصلی مونده...
+                </p>
+                <br>
+                <button onclick="nextStep()">ادامه بده 💕</button>
+            </div>
+        `;
+
+    }else{
+
+        result.innerHTML = `
+            <div class="message">
+                <div style="font-size:45px">😂</div>
+                <p>
+                اِ اِ! انتخاب سختی کردی!
+                <br>
+                ولی من یه فرصت دیگه بهت می‌دم 😌
+                </p>
+                <br>
+                <button onclick="nextStep()">باشه، ادامه می‌دم 😄</button>
+            </div>
+        `;
+    }
+
+    hearts(12);
+}
+
+function nextStep(){
+
+    const result = document.getElementById("result");
+
+    result.innerHTML = `
+        <div class="message" id="final">
+            ✨ بالاخره رسیدیم اینجا ✨
+            <br><br>
+            فقط خواستم بدونی...
+            <br>
+            بعضی آدم‌ها خودشون یه سورپرایزن 💗
+            <br><br>
+            🎀 تولدت مبارک 🎀
+            <br>
+            امیدوارم ۱۸ سالگیت پر از اتفاق‌های قشنگ باشه.
+        </div>
+    `;
+
+    hearts(25);
+
+    setTimeout(()=>{
+        for(let i=0;i<20;i++){
+            createSparkle();
+        }
+    },300);
+}
+
+function hearts(amount){
+
+    for(let i=0;i<amount;i++){
+
+        setTimeout(()=>{
+
+            const heart=document.createElement("div");
+
+            heart.className="heart";
+
+            const symbols=["💗","💖","💕","✨","💝"];
+
+            heart.innerHTML =
+                symbols[Math.floor(Math.random()*symbols.length)];
+
+            heart.style.left =
+                Math.random()*100+"vw";
+
+            heart.style.animationDuration =
+                (3+Math.random()*4)+"s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(()=>{
+                heart.remove();
+            },7000);
+
+        },i*120);
+    }
+}
+
+function createSparkle(){
+
+    const s=document.createElement("div");
+
+    s.className="sparkle";
+    s.innerHTML="✨";
+
+    s.style.left=(20+Math.random()*60)+"vw";
+    s.style.top=(35+Math.random()*30)+"vh";
+
+    document.body.appendChild(s);
+
+    setTimeout(()=>{
+        s.remove();
+    },900);
+}
+
+</script>
 
 </body>
 </html>
