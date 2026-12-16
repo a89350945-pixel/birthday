@@ -1,378 +1,207 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>یه سورپرایز برای تو 🎁</title>
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#281333"><title>دنیای صورتی مهشید 🐱💗</title>
 <style>
-*{
-    box-sizing:border-box;
-    margin:0;
-    padding:0;
-}
+:root{--pink:#ff58a2;--pink2:#ffd6e9;--deep:#8f3768;--cream:#fff8fc;--lilac:#9d66ff;--shadow:0 14px 38px #0006}
+*{box-sizing:border-box}html{min-height:100%;background:#100818}body{margin:0;min-height:100vh;font-family:Tahoma,"Segoe UI",sans-serif;color:#fff;background:radial-gradient(circle at top,#71345f,#281333 55%,#100818);overflow-x:hidden}button{font:inherit;cursor:pointer;border:0;-webkit-tap-highlight-color:transparent}.sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.floaty{position:absolute;opacity:.65;animation:drift var(--dur,7s) ease-in-out infinite alternate;font-size:var(--size,22px)}@keyframes drift{to{transform:translate(var(--dx,12px),-24px) rotate(16deg)}}.app{position:relative;z-index:1;width:min(100% - 24px,620px);margin:0 auto;padding:22px 0 35px;min-height:100vh;display:flex;flex-direction:column;justify-content:center}.topline{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:13px;font-size:12px;font-weight:bold;color:#ffe0f0}.pill{background:#ffffff14;border:1px solid #ffffff35;padding:8px 12px;border-radius:999px;box-shadow:0 5px 15px #0003;color:#ffe4f1}.card{position:relative;text-align:center;background:#ffffff12;border:1px solid #ffffff35;border-radius:30px;padding:clamp(20px,5vw,34px) clamp(15px,5vw,30px);box-shadow:var(--shadow);overflow:hidden;backdrop-filter:blur(12px);animation:cardIn .55s ease both}.card:before{content:"";position:absolute;inset:7px;border:1px dashed #ffffff35;border-radius:23px;pointer-events:none}.card>*{position:relative}.hidden{display:none!important}.hero-cat{font-size:clamp(76px,19vw,112px);line-height:1.2;filter:drop-shadow(0 9px 5px #d65c9b24);animation:bob 2.5s ease-in-out infinite}.mini-cat{font-size:48px;display:inline-block;animation:bob 2s ease-in-out infinite}h1{font-size:clamp(25px,7vw,38px);line-height:1.5;margin:9px 0;color:#ffb5dc}h2{font-size:clamp(21px,5.5vw,29px);line-height:1.6;color:#ffb5dc;margin:8px 0 10px}p{line-height:2;margin:8px auto 16px;max-width:480px;font-size:clamp(14px,3.8vw,17px)}.sub{font-size:13px;color:#a45a80}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:5px;padding:13px 21px;border-radius:999px;background:linear-gradient(135deg,#ff58a2,#9d66ff);color:white;font-weight:bold;box-shadow:0 7px 0 #743d92,0 12px 20px #ff58a244;transition:transform .18s,filter .18s;min-height:48px}.btn:active{transform:translateY(4px);box-shadow:0 3px 0 #743d92}.btn.secondary{background:linear-gradient(135deg,#d8c1ff,#b89bfa);box-shadow:0 7px 0 #9876dc,0 12px 20px #a58ae528}.btn.soft{background:#fff;color:#b74c84;border:1px solid #f8b5d4;box-shadow:0 5px 0 #f2c0d9}.progress-wrap{margin:0 0 14px}.progress-label{display:flex;justify-content:space-between;font-size:12px;font-weight:bold;color:#ffe0f0;margin-bottom:7px}.progress{height:9px;background:#fff9;border:1px solid #fff;border-radius:99px;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,#ff9dcb,#bba1ff);border-radius:99px;transition:width .5s}.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}.cat-choice{background:#fff;border:2px solid #ffe0ef;border-radius:20px;padding:13px 4px 11px;box-shadow:0 6px 0 #f5d1e2;transition:.2s;color:#ffe0f0}.cat-choice span{display:block;font-size:clamp(38px,10vw,57px);margin-bottom:6px}.cat-choice small{font-weight:bold;font-size:12px}.cat-choice:active{transform:translateY(3px)}.envelope-choices{align-items:start;gap:12px;margin:16px auto;max-width:390px}.envelope{position:relative;width:100%;min-height:112px;padding:8px 4px 7px!important;border-radius:15px 15px 18px 18px!important;background:linear-gradient(155deg,#fffafd,#ffdced)!important;border:2px solid #f7a8ce!important;box-shadow:0 5px 0 #d98db7,0 8px 15px #8e3f7130!important;color:#98436f!important;overflow:hidden;isolation:isolate;animation:envBob 2.2s ease-in-out infinite}.envelope:nth-child(2){animation-delay:.2s}.envelope:nth-child(3){animation-delay:.4s}.envelope:before{content:"";position:absolute;left:0;right:0;bottom:0;height:55%;background:linear-gradient(145deg,#ffc6df,#f69bc6);clip-path:polygon(0 0,50% 62%,100% 0,100% 100%,0 100%);z-index:2;pointer-events:none}.envelope:after{content:"♥";position:absolute;left:50%;top:43px;transform:translateX(-50%);font-size:15px;color:#fff;z-index:4;text-shadow:0 1px 3px #c45c91}.envelope .envelope-cat{display:block;font-size:27px;margin:0 auto 2px;line-height:1.1;position:relative;z-index:4;filter:drop-shadow(0 2px 1px #b85b8a33)}.envelope .env-flap{position:absolute;left:0;right:0;top:39px;height:40px;background:linear-gradient(145deg,#ffb9d8,#f48fbe);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .48s cubic-bezier(.2,.8,.2,1);z-index:5;filter:drop-shadow(0 2px 1px #b85b8a55)}.envelope .env-letter{position:absolute;left:12%;right:12%;top:43px;height:45px;border-radius:7px;background:#fff;transform:translateY(0);transition:transform .48s cubic-bezier(.2,.8,.2,1);z-index:1;box-shadow:0 2px 5px #9b477733}.envelope small{position:relative;display:block;margin-top:8px;color:#98436f;font-weight:bold;font-size:11px;z-index:6}.envelope.opened{animation:envOpen .45s ease both}.envelope.opened .env-flap{transform:rotateX(180deg);z-index:1}.envelope.opened .env-letter{transform:translateY(-22px)}.envelope.correct{border-color:#b8a0ff!important;box-shadow:0 0 0 2px #e8ddff,0 5px 0 #c6b2ef!important}.envelope.correct .env-letter:after{content:"";display:none}.envelope.wrong{border-color:#ff9eae!important}.envelope.wrong .env-letter:after{content:""}
+#catMessage{position:relative;z-index:12;display:block;min-height:0;margin:16px auto 12px;padding:13px 14px;max-width:440px;border:1px solid #ffc1df;border-radius:18px;background:linear-gradient(135deg,#fff0f8,#ffe0ef);color:#92345f;text-shadow:none;font-size:clamp(15px,4vw,18px);font-weight:900;line-height:1.9;box-shadow:0 5px 0 #d98db7,0 10px 22px #0002;animation:messagePop .45s cubic-bezier(.2,.8,.2,1) both}
+#catMessage:empty{display:none}
+@keyframes messagePop{0%{opacity:0;transform:translateY(12px) scale(.94)}100%{opacity:1;transform:translateY(0) scale(1)}}@keyframes envBob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-4px) rotate(1deg)}}@keyframes envOpen{0%{transform:scale(1)}45%{transform:scale(1.07) rotate(-2deg)}100%{transform:scale(1)}}@media(max-width:390px){.envelope-choices{gap:7px}.envelope{min-height:106px}.envelope .envelope-cat{font-size:25px}.envelope small{font-size:10px}}
+.cat-choice.correct{border-color:#b8a0ff;box-shadow:0 0 0 4px #e8ddff,0 6px 0 #c6b2ef;animation:pop .45s}.cat-choice.wrong{animation:shake .35s;border-color:#ff9eae}.message{min-height:27px;font-size:14px;font-weight:bold;color:#ffd0e9;margin:8px 0}.star-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:17px 0}.star{height:70px;border-radius:18px;background:linear-gradient(145deg,#59304f,#3b2046);border:1px solid #c67ab1;box-shadow:0 5px 0 #281333;font-size:32px;color:#ffe0f0;transition:.2s}.star.got{background:#fff1a9;transform:scale(.92);box-shadow:0 0 18px #ffda65}.star:disabled{opacity:1}.run-area{position:relative;height:140px;border:1px dashed #f2a6cb;border-radius:22px;background:#ffffff0c;overflow:hidden;margin:17px 0}.mouse{position:absolute;left:10%;top:18px;font-size:32px;pointer-events:none}.run-btn{position:absolute;left:42%;top:70px;transform:translateX(-50%);white-space:nowrap;padding:11px 15px;border-radius:999px;background:#c7b1ff;color:#593a87;font-weight:bold;box-shadow:0 5px 0 #9d83e2;transition:left .18s,top .18s}.heart-box{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:18px auto}.heart{font-size:34px;border-radius:16px;padding:9px;background:#ffffff14;border:1px solid #ffffff35;box-shadow:0 4px 0 #422044}.heart:active{transform:scale(.9)}.ending{background:linear-gradient(155deg,#54264f,#281333 55%,#100818);border-color:#ffffff45;backdrop-filter:none;box-shadow:0 10px 24px #0004}.ending .final-message{background:#ffffff10;border-color:#ffffff30}.ending .calendar{background:#ffffff12;border-color:#d88abd;color:#fff}.ending .calendar h3{color:#ffc3e4}.ending .days span{background:#ffffff14;color:#fff0f7}.ending .days .weekday{background:#71345f;color:#ffe0f0}.ending .days .birthday{background:#ff58a2;color:white}.ending .languages{color:#ffd4ed}.ending .tiny{color:#f2c7e2}.ending .hero-cat{font-size:76px}.birthday-title{color:#ffb7dc;text-shadow:0 2px #71345f;font-size:clamp(25px,7vw,39px)}.final-message{white-space:pre-line;text-align:center;line-height:2.05;font-size:clamp(15px,4vw,18px);background:#ffffff12;border:1px solid #ffffff30;border-radius:21px;padding:16px;margin:14px 0;color:#fff0f7}.languages{font-size:14px;color:#a64b7c;min-height:23px;font-weight:bold}.calendar{margin:18px auto 0;max-width:330px;background:#ffffff12;border:2px solid #d88abd;border-radius:20px;padding:13px;box-shadow:0 7px 0 #281333}.calendar h3{margin:3px 0 12px;color:#a7487a}.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.days span{padding:7px 0;border-radius:8px;background:#ffffff14;font-size:12px;color:#fff0f7}.days .empty-day{background:transparent;border:0;box-shadow:none}.days .weekday{font-weight:bold;background:#71345f;color:#ffe0f0}.days .birthday{background:#e85e9e;color:white;font-weight:bold;box-shadow:0 0 0 3px #ffc0df}.tiny{font-size:11px;color:#f2c7e2}.toast{position:fixed;z-index:10;bottom:18px;left:50%;transform:translateX(-50%);background:#8c3c6b;color:white;padding:11px 16px;border-radius:999px;box-shadow:var(--shadow);font-size:13px;max-width:90vw;text-align:center}.burst{position:fixed;z-index:5;top:-40px;pointer-events:none;animation:fall var(--t,3s) linear forwards;font-size:var(--s,23px)}.pawline{font-size:21px;letter-spacing:5px;color:#f1a0c8;margin:12px 0}.welcome-actions{display:flex;flex-direction:row;direction:rtl;align-items:center;justify-content:center;gap:14px;margin:18px auto 10px;max-width:440px}.yes-wrap{position:relative;flex:1;max-width:290px}.yes-btn{width:100%;min-height:66px;font-size:clamp(20px,5vw,25px);padding:17px 20px;box-shadow:0 8px 0 #743d92,0 14px 25px #ff58a255}.yes-arrows{display:flex;justify-content:center;gap:16px;color:#ffe18a;font-size:26px;font-weight:900;line-height:1;margin-bottom:5px;animation:pointPulse .75s ease-in-out infinite alternate}.yes-arrows span{display:inline-block;transform:rotate(90deg)}.no-zone{position:static;flex:0 1 auto;width:auto;height:auto;border:0;border-radius:0;background:transparent;overflow:visible;box-shadow:none}.no-zone .no-message{display:none}.no-message{position:static;display:block;margin:12px 0 4px;min-height:28px;font-size:15px;line-height:1.7;color:#ffe0f0;text-align:center}.no-btn{position:relative;left:auto;top:auto;transform:none;min-height:48px;padding:12px 20px;font-size:17px;background:#ffffff20;color:#ffe6f2;border:1px solid #ffffff55;border-radius:999px;box-shadow:none;z-index:20;white-space:nowrap;transition:transform .12s;will-change:left,top}.no-btn.running-away{position:fixed;transform:translate(-50%,-50%);transition:left .19s cubic-bezier(.2,.75,.25,1),top .19s cubic-bezier(.2,.75,.25,1);}.no-message{min-height:28px;color:#ffe0f0;font-weight:bold;font-size:15px;margin:12px 0 4px}@keyframes pointPulse{to{transform:translateY(5px);opacity:.65}}@media(max-width:360px){.welcome-actions{gap:8px}.yes-btn{min-height:60px;padding:14px 12px}.no-btn{padding:7px 10px}}@keyframes cardIn{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}@keyframes pop{50%{transform:scale(1.08)}}@keyframes shake{25%,75%{transform:translateX(5px)}50%{transform:translateX(-5px)}}@keyframes fall{to{transform:translate(var(--x,20px),110vh) rotate(540deg);opacity:0}}.countdown-overlay{position:fixed;inset:0;z-index:30;display:flex;align-items:flex-end;justify-content:center;padding:20px;background:radial-gradient(circle at top,#71345f,#281333 55%,#100818);color:#fff;text-align:center;overflow:hidden}.countdown-card{width:min(100%,460px);padding:28px 20px;border:1px solid #ffffff35;border-radius:30px;background:#ffffff10;box-shadow:0 20px 70px #0007;backdrop-filter:blur(12px);animation:cardIn .5s ease both}.countdown-kitty{font-size:clamp(62px,18vw,100px);animation:bob 1.6s ease-in-out infinite}.countdown-caption{font-size:clamp(17px,4.5vw,22px);line-height:1.9;color:#ffe0f0}.countdown-number{font-size:clamp(100px,30vw,150px);line-height:1.2;font-weight:900;color:#ff8ec8;text-shadow:0 0 28px #ff58a288;animation:riseCount .95s ease-in-out infinite alternate}.countdown-foot{color:#ffd1e9;font-size:14px;line-height:1.8}@keyframes countPop{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}@keyframes riseCount{from{transform:translateY(35px) scale(.86);opacity:.55}to{transform:translateY(-95px) scale(1.12);opacity:1}}.nickname-choices{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:18px 0}.nickname{min-width:105px}.nickname.used{filter:grayscale(.25);opacity:.7}.run-btn{transition:left .22s,top .22s,transform .22s}
+/* بازی تعقیب موش و پنیر */
+.run-area{height:205px;min-height:205px;cursor:crosshair;touch-action:manipulation;user-select:none;background:radial-gradient(ellipse at center,#ffffff13,#ffffff05 70%),repeating-linear-gradient(45deg,#ffffff06 0 10px,transparent 10px 20px);box-shadow:inset 0 0 24px #0002}
+.mouse-player,.cheese-target{position:absolute;display:block;overflow:visible;pointer-events:none;will-change:left,top,transform;transition:left .48s cubic-bezier(.2,.8,.2,1),top .48s cubic-bezier(.2,.8,.2,1),transform .3s ease;filter:drop-shadow(0 5px 4px #0004)}
+.mouse-player{width:62px;height:68px;left:20px;top:66px;transform:rotate(12deg);z-index:2}
+.cheese-target{width:48px;height:44px;left:calc(100% - 68px);top:76px;z-index:1;animation:cheeseWiggle 1.2s ease-in-out infinite}
+.run-area.chasing .mouse-player{transform:rotate(0deg) scale(1.08)}
+.run-area.caught .mouse-player{transform:rotate(0deg) scale(1.2)}
+.run-area.caught .cheese-target{transform:scale(.45) rotate(25deg);opacity:.2}
+.caught-spark{position:absolute;left:50%;top:50%;font-size:38px;opacity:0;transform:translate(-50%,-50%) scale(.3);pointer-events:none}
+.run-area.caught .caught-spark{animation:caughtPop .7s ease-out forwards}
+@keyframes cheeseWiggle{0%,100%{rotate:-5deg}50%{rotate:7deg}}
+@keyframes caughtPop{0%{opacity:0;transform:translate(-50%,-50%) scale(.3)}45%{opacity:1;transform:translate(-50%,-75%) scale(1.35)}100%{opacity:0;transform:translate(-50%,-115%) scale(.8)}}
+@media(prefers-reduced-motion:reduce){.mouse-player,.cheese-target{transition-duration:.08s}.cheese-target{animation:none}}
 
-body{
-    min-height:100vh;
-    font-family:Tahoma, Arial, sans-serif;
-    background:
-        radial-gradient(circle at top,#5b174d 0%,#250d2d 40%,#100818 100%);
-    color:white;
-    overflow:hidden;
-}
+@media(max-width:380px){.app{width:calc(100% - 16px);padding:12px 0 22px}.card{padding:18px 12px}.choices{gap:7px}.cat-choice{border-radius:16px}.cat-choice small{font-size:10px}.star{height:60px}.btn{padding:12px 16px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
-.container{
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    padding:25px;
-    position:relative;
-}
+/* شمارش معکوس مثل نسخهٔ پشتیبان */
+.countdown-overlay{display:block;align-items:initial;justify-content:initial;padding:0;background:radial-gradient(circle at top,#8a477b,#321442 60%,#100818);}
+.countdown-kitty{position:absolute;z-index:6;left:50%;bottom:-180px;transform:translateX(-50%);font-size:120px;animation:none;transition:bottom 1s;}
+.countdown-kitty.up{bottom:calc(50% - 30px);}
+.countdown-number{position:absolute;z-index:7;left:50%;top:22%;transform:translateX(-50%);font-size:100px;font-weight:bold;color:#fff;text-shadow:0 0 25px #ff7ac8;animation:none;line-height:1.2;}
+.countdown-number.boom{animation:boom .6s forwards;}
+@keyframes boom{to{transform:translateX(-50%) scale(2.5) rotate(15deg);opacity:0}}
 
-.card{
-    width:100%;
-    max-width:520px;
-    text-align:center;
-    padding:35px 24px;
-    border-radius:30px;
-    background:rgba(255,255,255,.08);
-    border:1px solid rgba(255,255,255,.15);
-    box-shadow:0 20px 70px rgba(0,0,0,.45);
-    backdrop-filter:blur(12px);
-    animation:appear 1s ease;
-}
+/* حرکت‌های نرم و پیوسته بین مرحله‌ها و شمارش معکوس */
+.card.stage-enter{animation:stageGlide .42s cubic-bezier(.22,.75,.25,1) both;will-change:transform,opacity}
+@keyframes stageGlide{from{opacity:0;transform:translate3d(0,10px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+.countdown-overlay{display:block;padding:0;isolation:isolate}
+.countdown-kitty{position:absolute;left:50%;bottom:-190px;z-index:6;transform:translate3d(-50%,0,0);font-size:clamp(84px,25vw,120px);line-height:1;transition:bottom .68s cubic-bezier(.2,.75,.25,1);will-change:bottom}
+.countdown-kitty.up{bottom:calc(50% - 65px)}
+.countdown-number{position:absolute;left:50%;top:auto;bottom:-24vh;z-index:7;transform:translate3d(-50%,0,0) scale(.82);font-size:clamp(100px,30vw,150px);font-weight:900;line-height:1.1;color:#fff;text-shadow:0 0 25px #ff7ac8,0 0 55px #ff7ac877;opacity:0;animation:none;transition:bottom .52s cubic-bezier(.18,.8,.22,1),opacity .22s ease,transform .52s cubic-bezier(.18,.8,.22,1);will-change:bottom,transform,opacity}
+.countdown-number.rise{bottom:calc(50% - 40px);opacity:1;transform:translate3d(-50%,0,0) scale(1)}
+.countdown-number.boom{bottom:calc(50% - 40px);opacity:0;transform:translate3d(-50%,-8vh,0) scale(1.8) rotate(8deg);transition:transform .34s ease,opacity .34s ease}
+@media(prefers-reduced-motion:reduce){.card.stage-enter{animation-duration:.01ms}.countdown-kitty,.countdown-number{transition-duration:.01ms}}
 
-.gift{
-    font-size:75px;
-    display:inline-block;
-    animation:float 2.5s ease-in-out infinite;
-    filter:drop-shadow(0 10px 20px rgba(255,80,170,.4));
-}
 
-h1{
-    font-size:29px;
-    margin:18px 0 14px;
-    line-height:1.5;
-}
+/* شمارش آرام‌تر، بدون گربه و با انتقال روان‌تر به سورپرایز */
+.countdown-overlay{background:radial-gradient(circle at top,#8a477b,#321442 60%,#100818);backdrop-filter:none;will-change:opacity}
+.countdown-number{bottom:-24vh;opacity:0;transform:translate3d(-50%,0,0) scale(.86);transition:bottom .78s cubic-bezier(.22,.72,.2,1),opacity .35s ease,transform .78s cubic-bezier(.22,.72,.2,1);text-shadow:0 0 18px #ff7ac8,0 0 36px #ff7ac855;will-change:bottom,transform,opacity}
+.countdown-number.rise{bottom:calc(50% - 55px);opacity:1;transform:translate3d(-50%,0,0) scale(1)}
+.countdown-number.boom{bottom:calc(50% - 55px);opacity:0;transform:translate3d(-50%,-5vh,0) scale(1.45);transition:transform .42s ease,opacity .42s ease}
+.card.stage-enter{animation:stageGlide .48s ease-out both;will-change:opacity,transform}
+@keyframes stageGlide{from{opacity:0;transform:translate3d(0,14px,0) scale(.995)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.countdown-number,.card.stage-enter{transition-duration:.01ms;animation-duration:.01ms}}
+.countdown-kitty{display:none!important}
+/* متن‌های متغیر روی خود دکمه نه */
+.no-message{display:none!important}
+.no-btn{max-width:min(46vw,210px);white-space:normal;line-height:1.45;text-align:center;overflow-wrap:anywhere}
+.no-btn.running-away{max-width:min(46vw,210px);white-space:normal}
 
-.subtitle{
-    font-size:16px;
-    line-height:2;
-    color:#f6dce9;
-    margin-bottom:25px;
-}
 
-button{
-    border:0;
-    padding:16px 30px;
-    border-radius:50px;
-    color:white;
-    font-size:17px;
-    font-weight:bold;
-    cursor:pointer;
-    background:linear-gradient(135deg,#ff4fa3,#9b5cff);
-    box-shadow:0 8px 30px rgba(255,79,163,.35);
-    transition:.25s;
-}
+/* انیمیشن‌های تزئینی بیشتر؛ بدون تغییر متن، ترتیب یا منطق مرحله‌ها */
+@keyframes kittyWiggle{0%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(-7deg) translateY(-3px)}75%{transform:rotate(7deg) translateY(-2px)}}
+@keyframes titleShimmer{0%,100%{text-shadow:0 0 0 #ff9acb}50%{text-shadow:0 0 15px #ff8fc9,0 0 25px #b58aff}}
+@keyframes cardGlow{0%,100%{box-shadow:var(--shadow),0 0 0 #ff7dbb00}50%{box-shadow:var(--shadow),0 0 24px #ff7dbb26}}
+@keyframes starTwinkle{0%,100%{transform:scale(1) rotate(0);filter:brightness(1)}50%{transform:scale(1.07) rotate(7deg);filter:brightness(1.25)}}
+@keyframes heartFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-9px) rotate(3deg)}}
+@keyframes pawPulse{0%,100%{opacity:.7;letter-spacing:5px}50%{opacity:1;letter-spacing:8px}}
+@keyframes softSpark{0%{opacity:0;transform:scale(.5) rotate(0)}45%{opacity:1}100%{opacity:0;transform:scale(1.5) rotate(35deg)}}
+.card:not(.ending){animation:cardIn .55s ease both,cardGlow 4.8s ease-in-out 1s infinite}
+.card h1,.card h2{animation:titleShimmer 4s ease-in-out infinite}
+.card .mini-cat{transform-origin:50% 80%;animation:bob 2s ease-in-out infinite,kittyWiggle 5s ease-in-out infinite}
+.hero-cat{transform-origin:50% 85%;animation:bob 2.5s ease-in-out infinite,kittyWiggle 6s ease-in-out infinite}
+.pawline{animation:pawPulse 3s ease-in-out infinite}
+.btn:not(:disabled){transition:transform .22s cubic-bezier(.2,.8,.2,1),filter .22s,box-shadow .22s}
+.btn:not(:disabled):hover{filter:brightness(1.09);transform:translateY(-3px) scale(1.025)}
+.envelope{transition:filter .25s,box-shadow .25s}
+.envelope:not(.opened):hover{filter:brightness(1.06);box-shadow:0 8px 0 #d98db7,0 13px 22px #8e3f7150!important}
+.envelope.opened{animation:envOpen .55s cubic-bezier(.2,.8,.2,1) both,cardGlow 2s ease-in-out}
+.star{animation:starTwinkle 3s ease-in-out infinite;transform-origin:center}
+.star:nth-child(2n){animation-delay:.45s}.star:nth-child(3n){animation-delay:.9s}
+.star.got{animation:starPop .45s cubic-bezier(.2,.9,.2,1) both}
+@keyframes starPop{0%{transform:scale(.7) rotate(-15deg)}55%{transform:scale(1.28) rotate(12deg)}100%{transform:scale(.92) rotate(0)}}
+.heart{animation:heartFloat 2.7s ease-in-out infinite}
+.heart:nth-child(2n){animation-delay:.35s}.heart:nth-child(3n){animation-delay:.7s}
+.run-btn{filter:drop-shadow(0 4px 5px #0002)}
+.nickname{animation:heartFloat 3s ease-in-out infinite}
+.nickname:nth-child(2){animation-delay:.3s}.nickname:nth-child(3){animation-delay:.6s}
+.ending .calendar,.ending .final-message{animation:messagePop .7s ease both}
+.ending .calendar{animation-delay:.18s}
+.birthday-title{animation:titleShimmer 2.8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.card:not(.ending),.card h1,.card h2,.card .mini-cat,.hero-cat,.pawline,.star,.heart,.mouse,.nickname,.birthday-title{animation:none!important}}
 
-button:hover{
-    transform:translateY(-3px) scale(1.03);
-}
 
-button:active{
-    transform:scale(.93);
-}
-
-.hidden{
-    display:none;
-}
-
-.message{
-    margin-top:25px;
-    padding:20px;
-    border-radius:22px;
-    background:rgba(255,255,255,.09);
-    line-height:2;
-    animation:pop .6s ease;
-}
-
-.choice{
-    margin-top:20px;
-    display:flex;
-    flex-direction:column;
-    gap:12px;
-}
-
-.choice button{
-    width:100%;
-}
-
-.small{
-    background:rgba(255,255,255,.1);
-    box-shadow:none;
-}
-
-#final{
-    font-size:21px;
-    line-height:2;
-    color:#ffd6eb;
-}
-
-.heart{
-    position:fixed;
-    bottom:-30px;
-    font-size:22px;
-    pointer-events:none;
-    animation:rise linear forwards;
-}
-
-.sparkle{
-    position:fixed;
-    pointer-events:none;
-    font-size:18px;
-    animation:sparkle .8s ease-out forwards;
-}
-
-@keyframes float{
-    0%,100%{transform:translateY(0) rotate(-3deg)}
-    50%{transform:translateY(-12px) rotate(3deg)}
-}
-
-@keyframes appear{
-    from{
-        opacity:0;
-        transform:translateY(30px) scale(.95);
-    }
-    to{
-        opacity:1;
-        transform:translateY(0) scale(1);
-    }
-}
-
-@keyframes pop{
-    from{
-        opacity:0;
-        transform:scale(.8);
-    }
-    to{
-        opacity:1;
-        transform:scale(1);
-    }
-}
-
-@keyframes rise{
-    to{
-        transform:translateY(-110vh) rotate(360deg);
-        opacity:0;
-    }
-}
-
-@keyframes sparkle{
-    to{
-        transform:translateY(-60px) scale(1.7);
-        opacity:0;
-    }
-}
-
-@media(max-width:450px){
-    h1{
-        font-size:25px;
-    }
-
-    .gift{
-        font-size:65px;
-    }
-
-    .card{
-        padding:30px 18px;
-    }
-}
-</style>
-</head>
-
+/* بهینه‌سازی برای گوشی‌های ضعیف‌تر: حفظ ظاهر، حذف افکت‌های سنگین و انیمیشن‌های دائمی */
+.card{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:0 8px 22px #0003!important}
+.card:not(.ending){animation:cardIn .32s ease both!important}
+.card h1,.card h2{animation:none!important;text-shadow:0 1px 9px #ff8fc955}
+.hero-cat,.mini-cat{animation:bob 3.2s ease-in-out infinite!important;filter:none!important}
+.pawline,.yes-arrows{animation:none!important}
+.envelope,.star,.heart,.nickname{animation:none!important;filter:none!important}
+.countdown-card{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:0 10px 28px #0005}
+.burst{animation-duration:1.8s!important}
+.mouse-player,.cheese-target{left:0!important;top:0!important;will-change:transform;transition:transform .52s cubic-bezier(.2,.8,.2,1),opacity .2s!important;filter:none!important}
+.mouse-player{transform:translate3d(20px,66px,0) rotate(12deg)}
+.cheese-target{transform:translate3d(0,76px,0);animation:cheeseWiggle 2.4s ease-in-out infinite}
+.run-area.caught .cheese-target{opacity:.2}
+@media(max-width:600px){.floaty{opacity:.42}.card{box-shadow:0 6px 16px #0003!important}.run-area{box-shadow:none!important}}
+@media(prefers-reduced-motion:reduce){.mouse-player,.cheese-target{transition-duration:.08s!important}.hero-cat,.mini-cat{animation:none!important}}
+</style></head>
 <body>
+<div class="sky" id="sky" aria-hidden="true"></div>
+<div id="countdownOverlay" class="countdown-overlay hidden" aria-live="assertive" role="status"><div id="countdownNumber" class="countdown-number">۵</div></div>
 
-<div class="container">
+<main class="app">
+<div class="topline"><span class="pill">🐾 گربه‌خونهٔ صورتی</span><span class="pill" id="stageBadge">شروع ماجرا ✨</span></div>
+<div class="progress-wrap hidden" id="progressWrap"><div class="progress-label"><span id="progressText">ماموریت ۱ از ۴</span><span id="progressPct">۰٪</span></div><div class="progress"><div class="bar" id="bar"></div></div></div>
+<section class="card" id="welcome">
+<div class="hero-cat">😻</div><div class="pawline">♡ 🐾 ♡ 🐾 ♡</div>
+<h1>خرگربه برات یه چیزی آماده کرده، مهشید 💗</h1><p class="sub">آماده‌ای؟</p><div class="welcome-actions"><div class="yes-wrap"><div class="yes-arrows" aria-hidden="true"><span>➜</span><span>➜</span><span>➜</span></div><button class="btn yes-btn" onclick="startGame()">آره! شروع کنیم 💗</button></div><div class="no-zone" id="noZone"><button class="no-btn" id="noBtn" onclick="chooseNo()">نه 🙈</button></div></div><div class="tiny">بدون آهنگ پس‌زمینه · فقط صداهای کوتاه دکمه‌ها</div>
+</section>
+<section class="card hidden" id="catsStage"><div class="mini-cat">🐱</div><h2>مأموریت اول: گربهٔ جادویی رو پیدا کن!</h2><p>سه تا گربه منتظرن. یکی‌شون کلید صورتی رو قایم کرده؛ روی انتخابت بزن!</p>
+<div class="choices envelope-choices"><button class="cat-choice envelope" onclick="chooseCat(this,0)" aria-label="پاکت گربه‌ای اول"><span class="envelope-cat">🐱</span><span class="env-flap"></span><span class="env-letter"></span><small>پاکت اول</small></button><button class="cat-choice envelope" onclick="chooseCat(this,1)" aria-label="پاکت گربه‌ای دوم"><span class="envelope-cat">😺</span><span class="env-flap"></span><span class="env-letter"></span><small>پاکت دوم</small></button><button class="cat-choice envelope" onclick="chooseCat(this,2)" aria-label="پاکت گربه‌ای سوم"><span class="envelope-cat">😽</span><span class="env-flap"></span><span class="env-letter"></span><small>پاکت سوم</small></button></div><div class="message" id="catMessage" aria-live="polite"></div><button class="btn hidden" id="catNext" onclick="showStage('starsStage',2)">بریم مرحله بعد ✨</button></section>
+<section class="card hidden" id="starsStage"><div class="mini-cat">🐈‍⬛</div><h2>مأموریت دوم: ستاره‌های گمشده</h2><p>شش ستاره توی این آسمون قایم شدن. همشون رو لمس کن تا چراغ‌های گربه‌خونه روشن بشن!</p><div class="star-grid" id="starGrid"></div><div class="message" id="starMessage" aria-live="polite">ستاره‌های پیدا شده: ۰ از ۶</div><button class="btn hidden" id="starNext" onclick="showStage('mouseStage',3)">آسمون روشن شد! 🌟</button></section>
+<section class="card hidden" id="mouseStage"><div class="mini-cat">🐈</div><h2>مأموریت سوم: موش کوچولوی فراری!</h2><p>موش کوچولو دنبال پنیره! هر جای زمین بازی رو لمس کنی، موش به سمت پنیر می‌دوه؛ اما پنیر هم فرار می‌کنه! کمکش کن تا بالاخره به پنیر برسه 😹</p><div class="run-area" id="runArea" role="button" tabindex="0" aria-label="برای حرکت موش، زمین بازی را لمس کن" onclick="chaseMouse()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();chaseMouse()}"><svg class="mouse-player" id="mousePlayer" viewBox="0 0 100 110" aria-label="موش از نمای بالا"><path d="M50 75 C35 88 68 91 51 107" fill="none" stroke="#d5a5bb" stroke-width="4" stroke-linecap="round"/><ellipse cx="29" cy="30" rx="17" ry="19" fill="#8b8796" stroke="#514b5d" stroke-width="3"/><ellipse cx="71" cy="30" rx="17" ry="19" fill="#8b8796" stroke="#514b5d" stroke-width="3"/><ellipse cx="29" cy="30" rx="9" ry="11" fill="#f5a9c8"/><ellipse cx="71" cy="30" rx="9" ry="11" fill="#f5a9c8"/><ellipse cx="50" cy="55" rx="25" ry="34" fill="#aaa6b5" stroke="#514b5d" stroke-width="3"/><ellipse cx="41" cy="49" rx="3.5" ry="4.5" fill="#292333"/><ellipse cx="59" cy="49" rx="3.5" ry="4.5" fill="#292333"/><path d="M47 61 Q50 65 53 61" fill="none" stroke="#514b5d" stroke-width="2" stroke-linecap="round"/><ellipse cx="50" cy="58" rx="4.5" ry="3.5" fill="#f28eae"/><path d="M27 60 L8 55 M28 66 L9 69 M73 60 L92 55 M72 66 L91 69" stroke="#eee0e8" stroke-width="2" stroke-linecap="round"/></svg><svg class="cheese-target" id="cheeseTarget" viewBox="0 0 100 90" aria-label="تکه پنیر"><path d="M10 28 L79 8 Q91 8 89 23 L77 78 Q74 88 63 81 L10 45 Q1 38 10 28Z" fill="#ffd84d" stroke="#bd8425" stroke-width="5"/><circle cx="35" cy="35" r="7" fill="#f4b52d"/><circle cx="65" cy="25" r="5" fill="#f4b52d"/><circle cx="61" cy="58" r="8" fill="#f4b52d"/><circle cx="27" cy="51" r="4" fill="#f4b52d"/></svg><div class="caught-spark" id="caughtSpark">✨</div></div><div class="message" id="mouseMessage">موش کوچولو آماده‌ست؛ زمین بازی رو لمس کن! 🐭</div><button class="btn hidden" id="mouseNext" onclick="showStage('heartStage',4)">موش رو گرفتم! 💞</button></section>
+<section class="card hidden" id="heartStage"><div class="mini-cat">😼💗</div><h2>خب مهشیدددد! 😏</h2><p>امیر تورو همیشه چی صدا می‌کرد؟ یکی رو انتخاب کن ببینم! 💕</p><div class="nickname-choices"><button class="btn nickname" onclick="pickNickname(this)">پرنسس 👑</button><button class="btn nickname" onclick="pickNickname(this)">گوگولی 🎀</button><button class="btn nickname" onclick="pickNickname(this)">ناناز 🌸</button></div><div class="message" id="nicknameMessage" aria-live="polite">فقط یکی؟ مطمئنی؟ 😹</div><button class="btn hidden" id="finalGate" onclick="openFinal()">خب بریم سراغ سورپرایز اصلی! 🎁</button></section>
+<section class="card ending hidden" id="ending"><div class="hero-cat">😻🎀</div><div class="pawline">🐾 💗 🐾 💗 🐾</div><h1 class="birthday-title">تولدت مبارک مهشید!</h1><div class="languages" id="birthdayLanguages">تولدت مبارک مهشید</div><p>همهٔ گربه‌های گربه‌خونه جمع شدن تا روز خاص تو رو جشن بگیرن! 🎂</p>
+<div class="final-message">پرنسس کوچولوی گوگولی من تولدت مبارک شما دیگه ۱۸ سالت شده خانممممم بالغ شدین برا خودتون 😎
 
-    <div class="card">
+خواستم از ته دل چیزی که آرزو کردم رو بگم. میخوام بگم که امیدوارمممم همیشه موفق باشی، همیشه بخندی و من شاهد اون لبخند هات باشم و همیشه داخل هر زمینه ای موفق و خوشحال باشی 😌
 
-        <div class="gift">🎁</div>
-
-        <h1>یه سورپرایز کوچولو برای تو دارم! ✨</h1>
-
-        <p class="subtitle">
-            ولی برای دیدنش باید یه مرحله رو رد کنی... 😏
-            <br>
-            آماده‌ای؟
-        </p>
-
-        <button onclick="start()">
-            شروع سورپرایز ✨
-        </button>
-
-        <div id="game" class="hidden">
-
-            <div class="message">
-                خب خب... 😌<br>
-                حالا یه انتخاب داری!
-                <br>
-                <strong>کدومو انتخاب می‌کنی؟</strong>
-            </div>
-
-            <div class="choice">
-
-                <button onclick="choose(1)">
-                    💗 گزینه اول
-                </button>
-
-                <button class="small" onclick="choose(2)">
-                    👀 گزینه دوم
-                </button>
-
-            </div>
-
-        </div>
-
-        <div id="result" class="hidden"></div>
-
-    </div>
-
-</div>
-
+❤️ تولدت مبارک ❤️</div>
+<div class="calendar"><h3>🎀 تقویم روز خاص تو 🎀</h3><div class="days"><span class="weekday">ش</span><span class="weekday">ی</span><span class="weekday">د</span><span class="weekday">س</span><span class="weekday">چ</span><span class="weekday">پ</span><span class="weekday">ج</span><span class="empty-day" aria-hidden="true"></span><span>۱</span><span>۲</span><span>۳</span><span>۴</span><span>۵</span><span>۶</span><span>۷</span><span>۸</span><span>۹</span><span>۱۰</span><span>۱۱</span><span>۱۲</span><span>۱۳</span><span>۱۴</span><span>۱۵</span><span>۱۶</span><span>۱۷</span><span>۱۸</span><span>۱۹</span><span>۲۰</span><span>۲۱</span><span>۲۲</span><span>۲۳</span><span>۲۴</span><span>۲۵</span><span class="birthday">۲۶ 💗</span><span>۲۷</span><span>۲۸</span><span>۲۹</span><span>۳۰</span></div><p class="tiny">۲۶ آذر — روزی که باید پر از لبخند باشه 💗</p></div>
+<button class="btn" onclick="celebrateAgain()">یه جشن کوچولوی دیگه! 🎉</button><button class="btn soft" onclick="location.reload()">از اول بازی کنیم 🐾</button></section>
+</main><div id="toast" class="toast hidden" role="status"></div>
 <script>
-
-function start(){
-
-    document.querySelector("button").style.display="none";
-
-    document.querySelector(".subtitle").innerHTML =
-        "آفرین 😌<br>حالا ببینیم انتخابت چیه...";
-
-    document.getElementById("game").classList.remove("hidden");
-
-    hearts(8);
+const $=id=>document.getElementById(id);let stage=0,stars=0,hearts=0,mouseTries=0,toastTimer,ctx=null;const totalStages=4;
+function makeSky(){const items=['💗','♡','🐾','✨','🎀','🌸','⭐'];for(let i=0;i<10;i++){const e=document.createElement('span');e.className='floaty';e.textContent=items[Math.random()*items.length|0];e.style.left=Math.random()*100+'%';e.style.top=Math.random()*100+'%';e.style.setProperty('--dur',(4+Math.random()*7)+'s');e.style.setProperty('--dx',(Math.random()*45-22)+'px');e.style.setProperty('--size',(12+Math.random()*17)+'px');$('sky').appendChild(e)}}makeSky();
+function sound(f=600,d=.07,type='sine',delay=0){try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;if(!ctx)ctx=new AC();if(ctx.state==='suspended')ctx.resume();const o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime+delay;o.type=type;o.frequency.setValueAtTime(f,t);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.035,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+d+.02)}catch(e){}}
+document.addEventListener('click',e=>{if(e.target.closest('button')){sound(570,.045,'triangle');sound(790,.05,'sine',.025)}});
+function burst(n=18,items=['💗','✨','🐾','🎀','🌸','⭐']){n=Math.min(n,12);for(let i=0;i<n;i++){const e=document.createElement('span');e.className='burst';e.textContent=items[Math.random()*items.length|0];e.style.left=Math.random()*100+'vw';e.style.setProperty('--t',(2.2+Math.random()*2.5)+'s');e.style.setProperty('--x',(Math.random()*150-75)+'px');e.style.setProperty('--s',(16+Math.random()*17)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),2200)}}
+function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.add('hidden'),1900)}
+let noMoveTarget=null,noMovePos=null,noActivated=false,noTapIndex=0;
+const noTapTexts=[
+'مطمئنی؟','واقعاً نمی‌خوای ببینی؟','از دستش میدی ها!','یه سورپرایز منتظرته!','آخرین فرصت؛ هنوزم نه؟','باشه، ولی کنجکاو نشدی؟','این همه زحمت کشیدم، یه نگاه بنداز!','نه گفتن رو انتخاب کردی؟ جدی؟','فکر کنم داری فرصت رو از دست میدی.','هنوز نظرت عوض نشده؟','می‌خوای همین‌طوری بی‌خبر بمونی؟','یکم فکر کن، بعد دوباره بگو نه.','اینقدر راحت از سورپرایز می‌گذری؟','شاید بهتره دوباره تصمیم بگیری.','هیچ ذره‌ای کنجکاوی نداری؟','قول میدم ارزش دیدن داره.','داری منو ناامید می‌کنی ها!','یعنی حتی نمی‌خوای بدونی چیه؟','خب، این تصمیم نهاییه؟','یه فرصت دیگه بهش بده.','مطمئنم بعداً میگی کاش دیده بودم.','باشه، ولی هنوز می‌تونی نظرتو عوض کنی.','این نه، نهِ واقعیه؟','فقط یه کلیک با دیدنش فاصله داری.','به این راحتی تسلیم میشی؟','یه چیزی میگه دوباره امتحان کن.','داری از روی لجبازی نه میگی؟','شاید سورپرایز از چیزی که فکر می‌کنی بهتر باشه.','این همه رمز و راز، اصلاً برات مهم نیست؟','خب، هنوزم جواب همونه؟','می‌خوای کنجکاویتو سرکوب کنی؟','فکرشو بکن اگه آره رو بزنی چی میشه.','من جای تو بودم، حداقل یه بار نگاه می‌کردم.','نه گفتن آسونه؛ دیدن سورپرایز جذاب‌تره.','هیچ راهی برای قانع کردنت نیست؟','باشه، یکم دیگه فرصت میدم فکر کنی.','تو از سورپرایز فرار می‌کنی یا از هیجانش؟','واقعاً می‌خوای این ماجرا همین‌جا تموم بشه؟','اینقدر مقاومت برای چیه؟','می‌تونی یه بار هم آره رو امتحان کنی.','شاید جواب بعدی‌ات فرق کنه.','هنوز یه ذره دلت نمی‌خواد بفهمی؟','با این نه گفتنت، کنجکاوی بیشتر میشه!','قرار نیست راز تا ابد راز بمونه.','یکم دیگه فکر کن؛ عجله‌ای نیست.','این نه رو با اطمینان گفتی؟','مطمئن باش دیدنش ضرر نداره.','همین یه بار فرصت بده.','هنوز هیچ تغییری تو تصمیم نیست؟','خب، می‌خوای من باز تلاش کنم؟','از این همه کنجکاویِ پنهان خبری نیست؟','این سورپرایز داره منتظر می‌مونه.','آخرش می‌خوای بدونی یا نه؟','نه گفتی، ولی شاید دلت آره بخواد.','بذار حدس بزنم؛ هنوز دو دلی؟','یه قدم تا کشفش مونده.','این مقاومتت واقعاً قابل توجهه.','باشه، باز هم می‌پرسم؛ آره؟','شاید این دفعه نظرت تغییر کنه.','می‌خوای فرصت کشف یه چیز قشنگ رو رد کنی؟','همچنان روی نه پافشاری می‌کنی؟','پس کنجکاوی امروز تعطیله؟','یه بار دیگه می‌تونی انتخاب کنی.','خب، هنوز آماده نیستی؟','من که جای تو بودم، جواب رو عوض می‌کردم.','این نه، خیلی محکم به نظر میاد؛ مطمئنی؟','فقط یه لحظه تصور کن سورپرایز چیه.','از دست دادن یه چیز جالب، حیف نیست؟','باشه، انتخاب با توئه؛ ولی هنوز می‌تونی ببینی.','هیچ‌وقت اینقدر سخت آره میگی؟','شاید یه آره کوچولو بد نباشه.','بازم نه؟ چه اراده‌ای!','این بارم نمی‌خوای تسلیم کنجکاوی بشی؟','من هنوز به آره امیدوارم.','اگه آماده شدی، راهش همون دکمه آره‌ست.','یه نه دیگه؟ پس دوباره می‌پرسم.','این ماجرا هنوز تموم نشده.','شاید بهتره یه بار دیگه بهش فرصت بدی.','هر بار نه، یه بار هم آره امتحان کن.','تصمیمت پابرجاست؟','هنوز سورپرایز رو پشت در نگه داشتی.','می‌خوای بالاخره پرده از راز برداری؟','خب، انتخاب بعدی با توئه.','بازم نه؛ من هنوز تسلیم نشدم.','اینقدر جدی با سورپرایز مخالفت می‌کنی؟','شاید یه جواب متفاوت، اتفاق متفاوتی بسازه.','کنجکاوی یه چیز خوبه؛ امتحانش کن.','فکر کنم این نه، نیاز به بازبینی داره.','بذار یه بار دیگه شانس آره رو امتحان کنی.','هنوز می‌خوای ندونی چه خبره؟','هر وقت خواستی، آره رو بزن و شروع کن.','آخرین سؤال این دور: مطمئنی؟'
+];
+function chooseNo(){
+  sound(260,.09,'triangle');
+  const b=$('noBtn');
+  b.textContent=noTapTexts[noTapIndex % noTapTexts.length];
+  noTapIndex++;
+  if(!noActivated){
+    noActivated=true;b.classList.add('running-away');document.body.appendChild(b);
+    b.style.left='50vw';b.style.top='55vh';noMovePos={x:innerWidth*.5,y:innerHeight*.55};
+  }
+  moveNoButton();
+}
+function moveNoButton(){
+  const b=$('noBtn'),pad=12;
+  const minX=b.offsetWidth/2+pad,maxX=Math.max(minX,innerWidth-b.offsetWidth/2-pad);
+  const minY=Math.max(80,b.offsetHeight/2+pad),maxY=Math.max(minY,innerHeight-b.offsetHeight/2-pad);
+  let x=minX+Math.random()*Math.max(1,maxX-minX),y=minY+Math.random()*Math.max(1,maxY-minY);
+  b.style.left=x+'px';b.style.top=y+'px';noMovePos={x,y};
+}
+function startGame(){sound(520,.1);sound(660,.12,'sine',.1);$('noBtn').remove();$('welcome').classList.add('hidden');$('progressWrap').classList.remove('hidden');showStage('catsStage',1);burst(10)}
+function showStage(id,num){document.querySelectorAll('.card').forEach(c=>{c.classList.remove('stage-enter');c.classList.add('hidden')});const next=$(id);next.classList.remove('hidden');next.classList.add('stage-enter');stage=num;$('stageBadge').textContent='مأموریت '+num+' از ۴';$('progressText').textContent='مأموریت '+num+' از ۴';$('progressPct').textContent=Math.round((num-1)/4*100)+'٪';$('bar').style.width=((num-1)/4*100)+'%';window.scrollTo(0,0);if(id==='mouseStage'&&!mouseCaught){chaseTurns=0;mouseBusy=false;const a=$('runArea'),m=$('mousePlayer'),c=$('cheeseTarget');const maxX=Math.max(8,a.clientWidth-48);a.classList.remove('caught','chasing');mousePos={x:20,y:Math.max(8,Math.min(66,a.clientHeight-68))};cheesePos={x:maxX,y:Math.max(8,Math.min(76,a.clientHeight-44))};m.style.transform='translate3d('+mousePos.x+'px,'+mousePos.y+'px,0) rotate(12deg)';c.style.transform='translate3d('+cheesePos.x+'px,'+cheesePos.y+'px,0)';$('mouseMessage').textContent='موش کوچولو آماده‌ست؛ زمین بازی رو لمس کن! 🐭'}burst(3)}
+function chooseCat(btn,n){if(btn.classList.contains('opened'))return;btn.classList.add('opened');if(n===1){btn.classList.add('correct');$('catMessage').textContent='آفرینننن مهشید حالا حق داری بری مرحله بعد😌';$('catNext').classList.remove('hidden');$('bar').style.width='25%';$('progressPct').textContent='۲۵٪';document.querySelectorAll('.envelope').forEach(b=>{if(b!==btn)b.disabled=true});burst(15,['🔑','💗','✨','🐾']);sound(820,.12,'sine')}else{btn.classList.add('wrong');$('catMessage').textContent='';sound(300,.09,'triangle');setTimeout(()=>{btn.classList.remove('wrong')},500)}}
+function buildStars(){const grid=$('starGrid');for(let i=0;i<6;i++){const b=document.createElement('button');b.className='star';b.textContent=['☆','✦','✧','☆','✦','✧'][i];b.setAttribute('aria-label','ستاره '+(i+1));b.onclick=()=>{if(b.disabled)return;b.disabled=true;b.classList.add('got');b.textContent='⭐';stars++;$('starMessage').textContent='ستاره‌های پیدا شده: '+stars+' از ۶';sound(650+stars*55,.08);burst(3,['✨','⭐','💗']);if(stars===6){$('starMessage').textContent='همهٔ ستاره‌ها برگشتن! گربه‌خونه روشن شد! 🌟';$('starNext').classList.remove('hidden');$('bar').style.width='50%';$('progressPct').textContent='۵۰٪';burst(20,['⭐','✨','💖'])}};grid.appendChild(b)}}buildStars();
+let chaseTurns=0,mouseBusy=false,mouseCaught=false,mousePos={x:20,y:66},cheesePos={x:220,y:76};
+function chaseMouse(){
+  if(mouseBusy||mouseCaught)return;
+  const area=$('runArea'),mouse=$('mousePlayer'),cheese=$('cheeseTarget');
+  const maxMX=Math.max(8,area.clientWidth-62),maxMY=Math.max(8,area.clientHeight-68);
+  const maxCX=Math.max(8,area.clientWidth-48),maxCY=Math.max(8,area.clientHeight-44);
+  chaseTurns++;mouseBusy=true;area.classList.add('chasing');
+  const targetX=Math.max(4,Math.min(maxMX,cheesePos.x-18));
+  const targetY=Math.max(4,Math.min(maxMY,cheesePos.y-12));
+  mousePos={x:targetX,y:targetY};
+  mouse.style.transform='translate3d('+mousePos.x+'px,'+mousePos.y+'px,0) rotate(0deg) scale(1.06)';
+  sound(430+Math.min(chaseTurns,5)*35,.055,'triangle');
+  if(chaseTurns>=7){
+    mouseCaught=true;mousePos={x:Math.max(4,Math.min(maxMX,cheesePos.x-7)),y:Math.max(4,Math.min(maxMY,cheesePos.y-8))};
+    mouse.style.transform='translate3d('+mousePos.x+'px,'+mousePos.y+'px,0) rotate(0deg) scale(1.18)';
+    cheese.style.transform='translate3d('+cheesePos.x+'px,'+cheesePos.y+'px,0) scale(.45) rotate(25deg)';
+    area.classList.add('caught');$('mouseMessage').textContent='گرفتییییش! موش کوچولو بالاخره به پنیر رسید! 🐭🧀';
+    $('mouseNext').classList.remove('hidden');$('bar').style.width='75%';$('progressPct').textContent='۷۵٪';
+    setTimeout(()=>{mouseBusy=false},560);setTimeout(()=>burst(9,['🧀','🐭','💗','✨']),260);
+    sound(700,.1,'sine');sound(880,.13,'sine',.08);return;
+  }
+  let nx,ny,tries=0;const minGap=Math.min(70,maxCX*.28);
+  do{nx=8+Math.random()*Math.max(1,maxCX-8);ny=8+Math.random()*Math.max(1,maxCY-8);tries++}
+  while(tries<10&&Math.hypot(nx-targetX,ny-targetY)<minGap);
+  cheesePos={x:nx,y:ny};cheese.style.transform='translate3d('+nx+'px,'+ny+'px,0)';
+  const lines=['اوه! پنیر دوباره فرار کرد! 😹','موش تندتر دوید، پنیرم تندتر فرار کرد!','نزدیک بود بگیرتش! دوباره لمس کن!','پنیر پیچید و رفت یه گوشه دیگه!','تعقیبش کن، دیگه خیلی نزدیکه!','موش کوچولو داره بهش می‌رسه!'];
+  $('mouseMessage').textContent=lines[Math.min(chaseTurns-1,lines.length-1)];
+  setTimeout(()=>{mouseBusy=false;area.classList.remove('chasing')},540);
 }
 
-function choose(option){
-
-    const game = document.getElementById("game");
-    const result = document.getElementById("result");
-
-    game.classList.add("hidden");
-    result.classList.remove("hidden");
-
-    if(option === 1){
-
-        result.innerHTML = `
-            <div class="message">
-                <div style="font-size:45px">🥰</div>
-                <p>
-                انتخاب قشنگی کردی!
-                <br><br>
-                ولی هنوز سورپرایز اصلی مونده...
-                </p>
-                <br>
-                <button onclick="nextStep()">ادامه بده 💕</button>
-            </div>
-        `;
-
-    }else{
-
-        result.innerHTML = `
-            <div class="message">
-                <div style="font-size:45px">😂</div>
-                <p>
-                اِ اِ! انتخاب سختی کردی!
-                <br>
-                ولی من یه فرصت دیگه بهت می‌دم 😌
-                </p>
-                <br>
-                <button onclick="nextStep()">باشه، ادامه می‌دم 😄</button>
-            </div>
-        `;
-    }
-
-    hearts(12);
-}
-
-function nextStep(){
-
-    const result = document.getElementById("result");
-
-    result.innerHTML = `
-        <div class="message" id="final">
-            ✨ بالاخره رسیدیم اینجا ✨
-            <br><br>
-            فقط خواستم بدونی...
-            <br>
-            بعضی آدم‌ها خودشون یه سورپرایزن 💗
-            <br><br>
-            🎀 تولدت مبارک 🎀
-            <br>
-            امیدوارم ۱۸ سالگیت پر از اتفاق‌های قشنگ باشه.
-        </div>
-    `;
-
-    hearts(25);
-
-    setTimeout(()=>{
-        for(let i=0;i<20;i++){
-            createSparkle();
-        }
-    },300);
-}
-
-function hearts(amount){
-
-    for(let i=0;i<amount;i++){
-
-        setTimeout(()=>{
-
-            const heart=document.createElement("div");
-
-            heart.className="heart";
-
-            const symbols=["💗","💖","💕","✨","💝"];
-
-            heart.innerHTML =
-                symbols[Math.floor(Math.random()*symbols.length)];
-
-            heart.style.left =
-                Math.random()*100+"vw";
-
-            heart.style.animationDuration =
-                (3+Math.random()*4)+"s";
-
-            document.body.appendChild(heart);
-
-            setTimeout(()=>{
-                heart.remove();
-            },7000);
-
-        },i*120);
-    }
-}
-
-function createSparkle(){
-
-    const s=document.createElement("div");
-
-    s.className="sparkle";
-    s.innerHTML="✨";
-
-    s.style.left=(20+Math.random()*60)+"vw";
-    s.style.top=(35+Math.random()*30)+"vh";
-
-    document.body.appendChild(s);
-
-    setTimeout(()=>{
-        s.remove();
-    },900);
-}
-
-</script>
-
-</body>
-</html>
+let nicknameClicks=0;function pickNickname(btn){if(btn.classList.contains('used'))return;btn.classList.add('used');nicknameClicks++;btn.textContent=btn.textContent.replace(' 👑','').replace(' 🎀','').replace(' 🌸','')+' ✓';$('nicknameMessage').textContent='هه هه! فکر کردی امیر فقط تو رو همین صدا می‌زنه؟ 😂💗 بیشتر بزن ببینم!';sound(720+nicknameClicks*50,.08);burst(7,['💗','🎀','😹','✨']);if(nicknameClicks>=3){$('nicknameMessage').textContent='تو همهٔ این ویژگی‌ها رو داری، یادت باشه 💗';$('finalGate').classList.remove('hidden');$('bar').style.width='100%';$('progressPct').textContent='۱۰۰٪';document.querySelectorAll('.nickname').forEach(b=>b.disabled=true);burst(20,['💗','💖','💕','🎀','✨'])}}
+let greetingTimer=null;
+function openFinal(){document.querySelectorAll('.card').forEach(c=>c.classList.add('hidden'));$('progressWrap').classList.add('hidden');$('stageBadge').textContent='سورپرایز داره باز می‌شه 💗';const overlay=$('countdownOverlay'),number=$('countdownNumber');overlay.classList.remove('hidden');number.classList.remove('rise','boom');number.textContent='۵';let n=5;const digits=['','۱','۲','۳','۴','۵'];function liftDigit(){number.classList.remove('rise','boom');number.textContent=digits[n];void number.offsetWidth;requestAnimationFrame(()=>number.classList.add('rise'));sound(n===1?820:620,.075,'square');if(n>1){n--;setTimeout(liftDigit,1120)}else{setTimeout(()=>{number.classList.remove('rise');number.classList.add('boom');sound(523,.1);sound(659,.1,'sine',.08);sound(784,.14,'sine',.16);burst(8,['💗','💖','💕','✨']);setTimeout(()=>{overlay.classList.add('hidden');number.classList.remove('rise','boom');$('stageBadge').textContent='سورپرایز باز شد 💗';const ending=$('ending');ending.classList.remove('hidden','stage-enter');ending.classList.add('stage-enter');window.scrollTo(0,0);cycleGreeting();if(!greetingTimer)greetingTimer=setInterval(cycleGreeting,1800)},420)},650)}}setTimeout(liftDigit,180)}
+const greetings=['تولدت مبارک مهشید','Happy Birthday, Mahshid!','Joyeux anniversaire, Mahshid !','¡Feliz cumpleaños, Mahshid!','Alles Gute zum Geburtstag, Mahshid!','Buon compleanno, Mahshid!','С днём рождения, Махшид!','马赫希德，生日快乐！','マフシード、お誕生日おめでとう！','마흐시드, 생일 축하해요!','Doğum günün kutlu olsun, Mahshid!'];let greetingIndex=0;function cycleGreeting(){if(!$('ending').classList.contains('hidden')){$('birthdayLanguages').textContent=greetings[greetingIndex];greetingIndex=(greetingIndex+1)%greetings.length;document.querySelectorAll('.floaty').forEach(e=>e.style.animationPlayState='paused')}}
+function celebrateAgain(){burst(75,['💗','💖','💕','💝','🐱','🎀','✨','🌸','⭐','🐾']);sound(523,.12);sound(659,.12,'sine',.12);sound(784,.2,'sine',.24);toast('یه عالمه عشق و پنجهٔ صورتی برای مهشید! 💗')}
+window.addEventListener('resize',()=>{const b=$('noBtn');if(b&&noActivated){const x=Math.max(b.offsetWidth/2+12,Math.min(innerWidth-b.offsetWidth/2-12,parseFloat(b.style.left)||innerWidth/2));const y=Math.max(80,Math.min(innerHeight-b.offsetHeight/2-12,parseFloat(b.style.top)||innerHeight*.55));b.style.left=x+'px';b.style.top=y+'px';}});
+</script></body></html>
